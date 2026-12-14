@@ -1,0 +1,2 @@
+# llama-cpp-ohos-igpu
+一个面向鸿蒙 PC (HarmonyOS PC) 的 llama.cpp GPU 推理后端。当前鸿蒙端 llama.cpp 普遍仅支持 CPU，本项目旨在尝试 Vulkan Compute 与桥接 SGL (SimpleGPULayer) 算子库，为鸿蒙核显构建底层推理后端。项目致力于算子适配与组合模拟，目标实现 ≤4B 轻量级大模型在鸿蒙 PC 核显上的端侧加速推理。
